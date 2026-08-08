@@ -1,0 +1,18 @@
+CompileFlags:
+  Add:
+    - -std=c11
+    - -Wall
+    - -Wextra
+
+    # These fix headers like fio_cli.h not found:
+    - -I.
+    - -Isrc
+    - -Isrc/DB
+    - -Isrc/Struct
+    - -Isrc/src
+    - -Ilib/facil
+    - -Ilib/facil/cli
+    - -Ilib/facil/http
+    - -Ilib/facil/fiobj
+  Remove:
+    - -fno-ipa-icf
